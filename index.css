@@ -66,7 +66,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 195px;
+    min-height: 250px;
     margin-top: 10px;
     text-transform: uppercase;
     background-color: #FFD09B;
@@ -96,10 +96,10 @@
 }
 
 
-#mypage-center-content main{
+#mypage-center-content section{
     display: flex;
     justify-content: center;
-    height: 195px;
+    min-height: 250px;
     margin-top: 10px;
     margin-bottom: 10px;
     margin-left: 0px;
@@ -151,19 +151,6 @@
     
 
 }
-/* .tech{
-    font-weight: bold;
-    color: #34699A;
-    margin-left: 25px;
-    flex-shrink: 0;
-    margin-left: 0;
-
-}
-.name{
-    font-style: italic;
-    color: #7FBCD2;
-    flex: 1;
-} */
 
 .projects{
     list-style-type: none;
@@ -267,7 +254,6 @@
         font-size: 1.2rem;
         letter-spacing: 1.5px;
         margin-bottom: 10px;
-        border: 10px;
         text-align: center;
     }
 
